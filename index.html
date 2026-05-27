@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wanderlux — Luxury travel agency crafting extraordinary journeys to the world's most breathtaking destinations.">
+  <title>Wanderlux — Luxury Travel Agency</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈</text></svg>">
+</head>
+<body>
+
+  <!-- NAV -->
+  <div id="nav-placeholder"></div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-particles"></div>
+    <div class="container" style="width:100%; position:relative; z-index:1;">
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="label">Award-Winning Travel</span>
+        </div>
+        <h1 class="display-xl">
+          The World<br>
+          <em>Awaits You</em>
+        </h1>
+        <p class="hero-sub">Curated luxury journeys to the world's most extraordinary destinations. Where every detail is an art form.</p>
+        <div class="hero-actions">
+          <a href="packages.html" class="btn btn-primary btn-lg">
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+            Explore Packages
+          </a>
+          <a href="destinations.html" class="btn btn-outline btn-lg">View Destinations</a>
+        </div>
+      </div>
+
+      <!-- Search -->
+      <div class="hero-search" style="margin-top: 4rem;">
+        <form class="search-card" id="search-form">
+          <div class="search-grid">
+            <div class="search-field">
+              <label>Where to?</label>
+              <input type="text" name="destination" placeholder="Maldives, Bali, Paris...">
+            </div>
+            <div class="search-field">
+              <label>Travel Date</label>
+              <input type="date" name="date">
+            </div>
+            <div class="search-field">
+              <label>Travellers</label>
+              <select name="travellers">
+                <option value="1">1 Traveller</option>
+                <option value="2" selected>2 Travellers</option>
+                <option value="3">3 Travellers</option>
+                <option value="4">4 Travellers</option>
+                <option value="5+">5+ Travellers</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary" style="white-space:nowrap; height:50px;">
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="16" height="16"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+              Search
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-section section-sm">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <div class="stat-number"><span data-count="15000" data-suffix="+">0+</span></div>
+          <div class="stat-label">Happy Travellers</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-1">
+          <div class="stat-number"><span data-count="85" data-suffix="+">0+</span></div>
+          <div class="stat-label">Destinations</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-2">
+          <div class="stat-number"><span data-count="19" data-suffix="">0</span></div>
+          <div class="stat-label">Years of Excellence</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-3">
+          <div class="stat-number"><span data-count="98" data-suffix="%">0%</span></div>
+          <div class="stat-label">Satisfaction Rate</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED DESTINATIONS -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <p class="label">Handpicked for You</p>
+        <h2 class="display-md">Featured <em>Destinations</em></h2>
+        <p>From the turquoise waters of the Maldives to the ancient temples of Kyoto — discover the destinations that inspire us most.</p>
+      </div>
+
+      <div class="destinations-grid reveal">
+        <!-- Card 1 - Large -->
+        <div class="dest-card">
+          <img class="dest-img" src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=900&q=80" alt="Maldives">
+          <div class="dest-overlay"></div>
+          <div class="dest-content">
+            <span class="dest-tag">Featured</span>
+            <h3 class="dest-name">Maldives</h3>
+            <p class="dest-country">Indian Ocean · South Asia</p>
+            <div class="dest-meta">
+              <div class="dest-price">from $2,499 <span>/ person</span></div>
+              <a href="packages.html" class="dest-arrow" aria-label="View packages">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="16" height="16"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="dest-card">
+          <img class="dest-img" src="https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?w=700&q=80" alt="Santorini">
+          <div class="dest-overlay"></div>
+          <div class="dest-content">
+            <span class="dest-tag">Popular</span>
+            <h3 class="dest-name">Santorini</h3>
+            <p class="dest-country">Cyclades · Greece</p>
+            <div class="dest-meta">
+              <div class="dest-price">from $1,899 <span>/ person</span></div>
+              <a href="packages.html" class="dest-arrow" aria-label="View packages">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="16" height="16"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="dest-card">
+          <img class="dest-img" src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=700&q=80" alt="Bali">
+          <div class="dest-overlay"></div>
+          <div class="dest-content">
+            <span class="dest-tag">Trending</span>
+            <h3 class="dest-name">Bali</h3>
+            <p class="dest-country">Indonesia · Southeast Asia</p>
+            <div class="dest-meta">
+              <div class="dest-price">from $1,299 <span>/ person</span></div>
+              <a href="packages.html" class="dest-arrow" aria-label="View packages">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="16" height="16"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="dest-card">
+          <img class="dest-img" src="https://images.unsplash.com/photo-1499678329028-101435549a4e?w=700&q=80" alt="Amalfi Coast">
+          <div class="dest-overlay"></div>
+          <div class="dest-content">
+            <span class="dest-tag">Luxury</span>
+            <h3 class="dest-name">Amalfi Coast</h3>
+            <p class="dest-country">Campania · Italy</p>
+            <div class="dest-meta">
+              <div class="dest-price">from $2,199 <span>/ person</span></div>
+              <a href="packages.html" class="dest-arrow" aria-label="View packages">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="16" height="16"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="dest-card">
+          <img class="dest-img" src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=700&q=80" alt="Kyoto">
+          <div class="dest-overlay"></div>
+          <div class="dest-content">
+            <span class="dest-tag">Cultural</span>
+            <h3 class="dest-name">Kyoto</h3>
+            <p class="dest-country">Kansai · Japan</p>
+            <div class="dest-meta">
+              <div class="dest-price">from $1,999 <span>/ person</span></div>
+              <a href="packages.html" class="dest-arrow" aria-label="View packages">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="16" height="16"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="dest-card">
+          <img class="dest-img" src="https://images.unsplash.com/photo-1531761535209-180857e963b9?w=700&q=80" alt="Patagonia">
+          <div class="dest-overlay"></div>
+          <div class="dest-content">
+            <span class="dest-tag">Adventure</span>
+            <h3 class="dest-name">Patagonia</h3>
+            <p class="dest-country">Aysén · Chile</p>
+            <div class="dest-meta">
+              <div class="dest-price">from $3,299 <span>/ person</span></div>
+              <a href="packages.html" class="dest-arrow" aria-label="View packages">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="16" height="16"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align:center; margin-top:3rem;">
+        <a href="destinations.html" class="btn btn-ghost">View All Destinations</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="section" style="background: var(--navy-light); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="container">
+      <div class="section-header">
+        <p class="label">Why Wanderlux</p>
+        <h2 class="display-md">Travel Like <em>Never Before</em></h2>
+        <p>We believe travel should transform you. That's why we obsess over every detail of your journey.</p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 2rem;">
+        <div class="reveal" style="text-align:center; padding: 2.5rem 2rem; border-radius: 12px; border: 1px solid rgba(255,255,255,0.06);">
+          <div style="width:56px; height:56px; border-radius:12px; background:rgba(201,168,76,0.1); border:1px solid rgba(201,168,76,0.2); display:flex; align-items:center; justify-content:center; margin:0 auto 1.5rem; color:var(--gold);">
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" width="26" height="26"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
+          </div>
+          <h3 style="font-family:var(--font-display); font-size:1.3rem; color:var(--cream); margin-bottom:.75rem;">Fully Vetted</h3>
+          <p style="font-size:.85rem; color:var(--text-muted); line-height:1.7;">Every hotel, guide, and experience is personally vetted by our travel experts before recommendation.</p>
+        </div>
+
+        <div class="reveal reveal-delay-1" style="text-align:center; padding: 2.5rem 2rem; border-radius: 12px; border: 1px solid rgba(255,255,255,0.06);">
+          <div style="width:56px; height:56px; border-radius:12px; background:rgba(201,168,76,0.1); border:1px solid rgba(201,168,76,0.2); display:flex; align-items:center; justify-content:center; margin:0 auto 1.5rem; color:var(--gold);">
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" width="26" height="26"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"/></svg>
+          </div>
+          <h3 style="font-family:var(--font-display); font-size:1.3rem; color:var(--cream); margin-bottom:.75rem;">Dedicated Concierge</h3>
+          <p style="font-size:.85rem; color:var(--text-muted); line-height:1.7;">Your personal travel concierge is available 24/7 before, during, and after your journey.</p>
+        </div>
+
+        <div class="reveal reveal-delay-2" style="text-align:center; padding: 2.5rem 2rem; border-radius: 12px; border: 1px solid rgba(255,255,255,0.06);">
+          <div style="width:56px; height:56px; border-radius:12px; background:rgba(201,168,76,0.1); border:1px solid rgba(201,168,76,0.2); display:flex; align-items:center; justify-content:center; margin:0 auto 1.5rem; color:var(--gold);">
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" width="26" height="26"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456z"/></svg>
+          </div>
+          <h3 style="font-family:var(--font-display); font-size:1.3rem; color:var(--cream); margin-bottom:.75rem;">Bespoke Itineraries</h3>
+          <p style="font-size:.85rem; color:var(--text-muted); line-height:1.7;">No two trips are alike. Every itinerary is crafted around your unique preferences and pace.</p>
+        </div>
+
+        <div class="reveal reveal-delay-3" style="text-align:center; padding: 2.5rem 2rem; border-radius: 12px; border: 1px solid rgba(255,255,255,0.06);">
+          <div style="width:56px; height:56px; border-radius:12px; background:rgba(201,168,76,0.1); border:1px solid rgba(201,168,76,0.2); display:flex; align-items:center; justify-content:center; margin:0 auto 1.5rem; color:var(--gold);">
+            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" width="26" height="26"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m-3-2.818l.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 style="font-family:var(--font-display); font-size:1.3rem; color:var(--cream); margin-bottom:.75rem;">Best Price Promise</h3>
+          <p style="font-size:.85rem; color:var(--text-muted); line-height:1.7;">We guarantee the best available rates. Found it cheaper? We'll match it — no questions asked.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOP PACKAGES PREVIEW -->
+  <section class="section">
+    <div class="container">
+      <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:1rem; margin-bottom:3.5rem;">
+        <div class="section-header-left">
+          <p class="label">Curated Experiences</p>
+          <h2 class="display-md">Popular <em>Packages</em></h2>
+        </div>
+        <a href="packages.html" class="btn btn-ghost">All Packages</a>
+      </div>
+
+      <div class="packages-grid">
+        <!-- Package 1 -->
+        <div class="pkg-card reveal">
+          <div class="pkg-image">
+            <img src="https://images.unsplash.com/photo-1602002418082-a4443e081dd1?w=600&q=80" alt="Maldives Overwater Escape">
+            <span class="pkg-badge luxury">Luxury</span>
+          </div>
+          <div class="pkg-body">
+            <div class="pkg-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-count">(142 reviews)</span>
+            </div>
+            <h3 class="pkg-title">Maldives Overwater Escape</h3>
+            <p class="pkg-desc">7 nights in a private overwater villa with infinity pool, butler service, and sunset dolphin cruises.</p>
+            <div class="pkg-features">
+              <span class="pkg-feature">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 3l14 9-14 9V3z"/></svg>
+                7 Nights
+              </span>
+              <span class="pkg-feature">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2h2a2 2 0 012 2v2.945"/></svg>
+                All-Inclusive
+              </span>
+              <span class="pkg-feature">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+                Flights Included
+              </span>
+            </div>
+            <div class="pkg-footer">
+              <div class="pkg-price">
+                <div class="pkg-price-from">From</div>
+                <div class="pkg-price-amount">$2,499</div>
+                <div class="pkg-price-per">per person</div>
+              </div>
+              <a href="contact.html" class="btn btn-primary">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package 2 -->
+        <div class="pkg-card reveal reveal-delay-1">
+          <div class="pkg-image">
+            <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=600&q=80" alt="Greek Island Odyssey">
+            <span class="pkg-badge popular">Most Popular</span>
+          </div>
+          <div class="pkg-body">
+            <div class="pkg-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-count">(289 reviews)</span>
+            </div>
+            <h3 class="pkg-title">Greek Island Odyssey</h3>
+            <p class="pkg-desc">10 days island-hopping through Santorini, Mykonos, and Crete with private yacht excursions.</p>
+            <div class="pkg-features">
+              <span class="pkg-feature">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 3l14 9-14 9V3z"/></svg>
+                10 Days
+              </span>
+              <span class="pkg-feature">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2h2a2 2 0 012 2v2.945"/></svg>
+                Half Board
+              </span>
+              <span class="pkg-feature">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586m0 0L11 14h4a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l.586-.586z"/></svg>
+                Guide Included
+              </span>
+            </div>
+            <div class="pkg-footer">
+              <div class="pkg-price">
+                <div class="pkg-price-from">From</div>
+                <div class="pkg-price-amount">$1,899</div>
+                <div class="pkg-price-per">per person</div>
+              </div>
+              <a href="contact.html" class="btn btn-primary">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package 3 -->
+        <div class="pkg-card reveal reveal-delay-2">
+          <div class="pkg-image">
+            <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&q=80" alt="Bali Wellness Retreat">
+          </div>
+          <div class="pkg-body">
+            <div class="pkg-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-count">(198 reviews)</span>
+            </div>
+            <h3 class="pkg-title">Bali Wellness Retreat</h3>
+            <p class="pkg-desc">8 days of pure rejuvenation with daily spa treatments, yoga sessions, and temple ceremonies.</p>
+            <div class="pkg-features">
+              <span class="pkg-feature">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 3l14 9-14 9V3z"/></svg>
+                8 Days
+              </span>
+              <span class="pkg-feature">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2h2a2 2 0 012 2v2.945"/></svg>
+                Full Board
+              </span>
+              <span class="pkg-feature">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                Spa Daily
+              </span>
+            </div>
+            <div class="pkg-footer">
+              <div class="pkg-price">
+                <div class="pkg-price-from">From</div>
+                <div class="pkg-price-amount">$1,299</div>
+                <div class="pkg-price-per">per person</div>
+              </div>
+              <a href="contact.html" class="btn btn-primary">Book Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section" style="background: var(--navy-mid); border-top:1px solid var(--border);">
+    <div class="container">
+      <div class="section-header">
+        <p class="label">What They Say</p>
+        <h2 class="display-md">Stories from <em>Travellers</em></h2>
+        <p>Real experiences from the people who trusted us with their most precious moments.</p>
+      </div>
+
+      <div class="testimonials-wrap">
+        <div class="testimonials-track">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">Our Maldives trip was beyond anything we could have imagined. Every detail was perfectly arranged — from the seaplane transfer to the private dining on the sandbank. Wanderlux made our honeymoon unforgettable.</p>
+            <div class="testimonial-author">
+              <img class="author-avatar" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Sarah">
+              <div>
+                <div class="author-name">Sarah & James Mitchell</div>
+                <div class="author-trip">Maldives Honeymoon Package</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">The Greek Islands itinerary was nothing short of perfection. Our private yacht was stunning, the local guides knew every hidden gem, and the hotels were extraordinary. Already planning our next trip with Wanderlux!</p>
+            <div class="testimonial-author">
+              <img class="author-avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Marcus">
+              <div>
+                <div class="author-name">Marcus Thompson</div>
+                <div class="author-trip">Greek Island Odyssey</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">The Bali wellness retreat completely transformed me. I arrived burnt out and left feeling reborn. The spa treatments, the morning yoga overlooking the rice terraces, the temple ceremonies — pure magic.</p>
+            <div class="testimonial-author">
+              <img class="author-avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=80" alt="Priya">
+              <div>
+                <div class="author-name">Priya Sharma</div>
+                <div class="author-trip">Bali Wellness Retreat</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">Five-star service from booking to landing back home. Our Kyoto experience during cherry blossom season was ethereal. Wanderlux secured temple access we never could have gotten on our own.</p>
+            <div class="testimonial-author">
+              <img class="author-avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="David">
+              <div>
+                <div class="author-name">David & Anne-Marie Leclerc</div>
+                <div class="author-trip">Kyoto Cultural Immersion</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-nav">
+        <button class="t-nav-btn t-prev" aria-label="Previous">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="18" height="18"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+        </button>
+        <div class="t-dots">
+          <div class="t-dot active"></div>
+          <div class="t-dot"></div>
+        </div>
+        <button class="t-nav-btn t-next" aria-label="Next">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="18" height="18"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-bg"></div>
+    <div class="container">
+      <div class="cta-content reveal">
+        <p class="label">Start Your Journey</p>
+        <h2 class="display-md">Ready to <em>Explore?</em></h2>
+        <p>Let our travel experts craft the perfect journey for you. Tell us your dreams — we'll handle every detail.</p>
+        <div class="cta-actions">
+          <a href="contact.html" class="btn btn-primary btn-lg">Plan My Trip</a>
+          <a href="packages.html" class="btn btn-outline btn-lg">Browse Packages</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <button class="lightbox-close" aria-label="Close">×</button>
+    <img id="lightbox-img" src="" alt="Gallery image">
+  </div>
+
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

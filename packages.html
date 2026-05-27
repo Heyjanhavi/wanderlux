@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse Wanderlux's curated travel packages — luxury, adventure, cultural, and wellness experiences with pricing details.">
+  <title>Packages — Wanderlux</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈</text></svg>">
+  <style>
+    .pkg-detail-table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; }
+    .pkg-detail-table tr { border-bottom: 1px solid rgba(255,255,255,0.06); }
+    .pkg-detail-table td { padding: .65rem 0; font-size: .82rem; }
+    .pkg-detail-table td:first-child { color: var(--text-muted); width: 45%; }
+    .pkg-detail-table td:last-child { color: var(--cream); font-weight: 500; }
+    .pkg-highlight { background: rgba(201,168,76,0.06); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-top: 1.5rem; }
+    .pkg-includes { list-style: none; display: flex; flex-direction: column; gap: .6rem; margin-top: 1rem; }
+    .pkg-includes li { display: flex; align-items: center; gap: .5rem; font-size: .82rem; color: var(--text-body); }
+    .pkg-includes li::before { content: '✓'; color: var(--gold); font-weight: 700; flex-shrink: 0; }
+    .pkg-excludes li::before { content: '✗'; color: #e74c3c; }
+    .package-detail { display: none; }
+    .package-detail.active { display: block; }
+    .pkg-tabs { display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: 2.5rem; }
+    .pkg-tab { padding: .6rem 1.4rem; border-radius: 100px; border: 1px solid rgba(255,255,255,.1); background: none; color: var(--text-muted); font-size: .78rem; font-family: var(--font-body); cursor: pointer; transition: all .2s; }
+    .pkg-tab.active, .pkg-tab:hover { background: var(--gold); border-color: var(--gold); color: var(--navy); }
+    .comparison-table { width: 100%; border-collapse: collapse; }
+    .comparison-table th { text-align: left; padding: 1rem 1.5rem; font-size: .7rem; letter-spacing: .15em; text-transform: uppercase; color: var(--gold); border-bottom: 1px solid var(--border); font-family: var(--font-body); font-weight: 500; }
+    .comparison-table td { padding: 1rem 1.5rem; font-size: .85rem; color: var(--text-body); border-bottom: 1px solid rgba(255,255,255,.04); }
+    .comparison-table tr:hover td { background: rgba(255,255,255,.02); }
+    .comparison-table td:first-child { color: var(--cream); font-weight: 500; }
+    .check { color: var(--gold); }
+    .cross { color: #e74c3c; }
+  </style>
+</head>
+<body>
+
+  <div id="nav-placeholder"></div>
+
+  <!-- PAGE HERO -->
+  <section class="about-hero" style="--bg-url: url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1600&q=80');">
+    <div class="page-hero-bg"></div>
+    <div class="container" style="position:relative; z-index:1;">
+      <p class="label" style="margin-bottom:1rem; opacity:0; animation: fadeUp 0.8s ease 0.3s forwards;">Carefully Curated</p>
+      <h1 class="display-lg" style="opacity:0; animation: fadeUp 0.8s ease 0.5s forwards;">
+        Travel <em>Packages</em>
+      </h1>
+      <p style="margin-top:1.25rem; color:rgba(255,255,255,0.65); max-width:520px; font-size:1.05rem; font-weight:300; opacity:0; animation: fadeUp 0.8s ease 0.7s forwards;">
+        From intimate escapes to grand adventures — every package is crafted to be completely seamless and utterly remarkable.
+      </p>
+    </div>
+  </section>
+
+  <!-- PACKAGES -->
+  <section class="section">
+    <div class="container">
+      <!-- Category Tabs -->
+      <div class="pkg-tabs">
+        <button class="pkg-tab active" data-cat="all">All Packages</button>
+        <button class="pkg-tab" data-cat="luxury">Luxury</button>
+        <button class="pkg-tab" data-cat="cultural">Cultural</button>
+        <button class="pkg-tab" data-cat="adventure">Adventure</button>
+        <button class="pkg-tab" data-cat="wellness">Wellness</button>
+        <button class="pkg-tab" data-cat="honeymoon">Honeymoon</button>
+      </div>
+
+      <div class="packages-grid" id="packages-grid">
+
+        <!-- Package 1 -->
+        <div class="pkg-card reveal" data-cat="luxury honeymoon">
+          <div class="pkg-image">
+            <img src="https://images.unsplash.com/photo-1602002418082-a4443e081dd1?w=600&q=80" alt="Maldives">
+            <span class="pkg-badge luxury">Luxury</span>
+          </div>
+          <div class="pkg-body">
+            <div class="pkg-rating"><span class="stars">★★★★★</span><span class="rating-count">(142 reviews)</span></div>
+            <h3 class="pkg-title">Maldives Overwater Escape</h3>
+            <p class="pkg-desc">7 nights in a private overwater villa with butler service, infinity pool, sunset dolphin cruise, and private beach dining.</p>
+            <table class="pkg-detail-table">
+              <tr><td>Duration</td><td>7 Nights / 8 Days</td></tr>
+              <tr><td>Accommodation</td><td>5-Star Overwater Villa</td></tr>
+              <tr><td>Meal Plan</td><td>All Inclusive</td></tr>
+              <tr><td>Best Season</td><td>Nov – Apr</td></tr>
+            </table>
+            <div class="pkg-features" style="margin-top:1.25rem;">
+              <span class="pkg-feature"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="11" height="11"><path d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>Flights Incl.</span>
+              <span class="pkg-feature"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="11" height="11"><path d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2h2a2 2 0 012 2v2.945"/></svg>All-Inclusive</span>
+              <span class="pkg-feature"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="11" height="11"><path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>Butler Service</span>
+              <span class="pkg-feature"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="11" height="11"><path d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.14 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0"/></svg>Seaplane Transfer</span>
+            </div>
+            <div class="pkg-footer">
+              <div class="pkg-price">
+                <div class="pkg-price-from">From</div>
+                <div class="pkg-price-amount">$2,499</div>
+                <div class="pkg-price-per">per person</div>
+              </div>
+              <a href="contact.html" class="btn btn-primary">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package 2 -->
+        <div class="pkg-card reveal reveal-delay-1" data-cat="cultural luxury">
+          <div class="pkg-image">
+            <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=600&q=80" alt="Greek Islands">
+            <span class="pkg-badge popular">Most Popular</span>
+          </div>
+          <div class="pkg-body">
+            <div class="pkg-rating"><span class="stars">★★★★★</span><span class="rating-count">(289 reviews)</span></div>
+            <h3 class="pkg-title">Greek Island Odyssey</h3>
+            <p class="pkg-desc">10-day island-hopping adventure through Santorini, Mykonos, and Crete with a private yacht excursion and archaeological tours.</p>
+            <table class="pkg-detail-table">
+              <tr><td>Duration</td><td>10 Days / 9 Nights</td></tr>
+              <tr><td>Accommodation</td><td>Boutique Cave Hotels</td></tr>
+              <tr><td>Meal Plan</td><td>Half Board</td></tr>
+              <tr><td>Best Season</td><td>May – Oct</td></tr>
+            </table>
+            <div class="pkg-features" style="margin-top:1.25rem;">
+              <span class="pkg-feature">✦ 3 Islands</span>
+              <span class="pkg-feature">⚓ Private Yacht</span>
+              <span class="pkg-feature">🏛 Guided Tours</span>
+              <span class="pkg-feature">✈ Flights Incl.</span>
+            </div>
+            <div class="pkg-footer">
+              <div class="pkg-price">
+                <div class="pkg-price-from">From</div>
+                <div class="pkg-price-amount">$1,899</div>
+                <div class="pkg-price-per">per person</div>
+              </div>
+              <a href="contact.html" class="btn btn-primary">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package 3 -->
+        <div class="pkg-card reveal reveal-delay-2" data-cat="wellness">
+          <div class="pkg-image">
+            <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&q=80" alt="Bali Wellness">
+          </div>
+          <div class="pkg-body">
+            <div class="pkg-rating"><span class="stars">★★★★★</span><span class="rating-count">(198 reviews)</span></div>
+            <h3 class="pkg-title">Bali Wellness Retreat</h3>
+            <p class="pkg-desc">8 days of total rejuvenation: daily spa treatments, sunrise yoga, Balinese cooking classes, and private temple ceremonies.</p>
+            <table class="pkg-detail-table">
+              <tr><td>Duration</td><td>8 Days / 7 Nights</td></tr>
+              <tr><td>Accommodation</td><td>Jungle Pool Villa</td></tr>
+              <tr><td>Meal Plan</td><td>Full Board</td></tr>
+              <tr><td>Best Season</td><td>Apr – Oct</td></tr>
+            </table>
+            <div class="pkg-features" style="margin-top:1.25rem;">
+              <span class="pkg-feature">🧘 Daily Yoga</span>
+              <span class="pkg-feature">💆 Spa Daily</span>
+              <span class="pkg-feature">🍃 Detox Menu</span>
+              <span class="pkg-feature">🛕 Temple Visit</span>
+            </div>
+            <div class="pkg-footer">
+              <div class="pkg-price">
+                <div class="pkg-price-from">From</div>
+                <div class="pkg-price-amount">$1,299</div>
+                <div class="pkg-price-per">per person</div>
+              </div>
+              <a href="contact.html" class="btn btn-primary">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package 4 -->
+        <div class="pkg-card reveal" data-cat="adventure">
+          <div class="pkg-image">
+            <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=600&q=80" alt="Kenya Safari">
+            <span class="pkg-badge" style="background:#2ecc71; color:white;">Adventure</span>
+          </div>
+          <div class="pkg-body">
+            <div class="pkg-rating"><span class="stars">★★★★★</span><span class="rating-count">(173 reviews)</span></div>
+            <h3 class="pkg-title">Kenya Safari Supreme</h3>
+            <p class="pkg-desc">12 days in the Masai Mara and Amboseli — witness the Great Migration from a luxury tented camp with expert wildlife guides.</p>
+            <table class="pkg-detail-table">
+              <tr><td>Duration</td><td>12 Days / 11 Nights</td></tr>
+              <tr><td>Accommodation</td><td>Luxury Safari Tented Camp</td></tr>
+              <tr><td>Meal Plan</td><td>Full Board</td></tr>
+              <tr><td>Best Season</td><td>Jul – Oct</td></tr>
+            </table>
+            <div class="pkg-features" style="margin-top:1.25rem;">
+              <span class="pkg-feature">🦁 Game Drives</span>
+              <span class="pkg-feature">🎈 Hot Air Balloon</span>
+              <span class="pkg-feature">🌍 Masai Village</span>
+              <span class="pkg-feature">📷 Photo Guide</span>
+            </div>
+            <div class="pkg-footer">
+              <div class="pkg-price">
+                <div class="pkg-price-from">From</div>
+                <div class="pkg-price-amount">$3,999</div>
+                <div class="pkg-price-per">per person</div>
+              </div>
+              <a href="contact.html" class="btn btn-primary">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package 5 -->
+        <div class="pkg-card reveal reveal-delay-1" data-cat="cultural">
+          <div class="pkg-image">
+            <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=600&q=80" alt="Kyoto">
+          </div>
+          <div class="pkg-body">
+            <div class="pkg-rating"><span class="stars">★★★★★</span><span class="rating-count">(156 reviews)</span></div>
+            <h3 class="pkg-title">Kyoto Cultural Immersion</h3>
+            <p class="pkg-desc">9 days of deep cultural discovery — tea ceremonies, Noh theatre, Zen meditation retreats, and private geisha performances.</p>
+            <table class="pkg-detail-table">
+              <tr><td>Duration</td><td>9 Days / 8 Nights</td></tr>
+              <tr><td>Accommodation</td><td>Ryokan (Traditional Inn)</td></tr>
+              <tr><td>Meal Plan</td><td>Breakfast + Experiences</td></tr>
+              <tr><td>Best Season</td><td>Mar – May, Oct – Nov</td></tr>
+            </table>
+            <div class="pkg-features" style="margin-top:1.25rem;">
+              <span class="pkg-feature">🍵 Tea Ceremony</span>
+              <span class="pkg-feature">🌸 Geisha Evening</span>
+              <span class="pkg-feature">⛩️ Temple Access</span>
+              <span class="pkg-feature">🥋 Zen Retreat</span>
+            </div>
+            <div class="pkg-footer">
+              <div class="pkg-price">
+                <div class="pkg-price-from">From</div>
+                <div class="pkg-price-amount">$1,999</div>
+                <div class="pkg-price-per">per person</div>
+              </div>
+              <a href="contact.html" class="btn btn-primary">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package 6 -->
+        <div class="pkg-card reveal reveal-delay-2" data-cat="honeymoon luxury">
+          <div class="pkg-image">
+            <img src="https://images.unsplash.com/photo-1499678329028-101435549a4e?w=600&q=80" alt="Amalfi">
+            <span class="pkg-badge" style="background:#e84393; color:white;">Honeymoon</span>
+          </div>
+          <div class="pkg-body">
+            <div class="pkg-rating"><span class="stars">★★★★★</span><span class="rating-count">(211 reviews)</span></div>
+            <h3 class="pkg-title">Amalfi Coast Romance</h3>
+            <p class="pkg-desc">14 days along Italy's most breathtaking coastline — Positano, Ravello, Capri — with private boat hire and Michelin-star dining.</p>
+            <table class="pkg-detail-table">
+              <tr><td>Duration</td><td>14 Days / 13 Nights</td></tr>
+              <tr><td>Accommodation</td><td>5-Star Clifftop Villas</td></tr>
+              <tr><td>Meal Plan</td><td>Breakfast + 5 Dinners</td></tr>
+              <tr><td>Best Season</td><td>May – Sep</td></tr>
+            </table>
+            <div class="pkg-features" style="margin-top:1.25rem;">
+              <span class="pkg-feature">⛵ Private Boat</span>
+              <span class="pkg-feature">🍝 Michelin Dining</span>
+              <span class="pkg-feature">🏊 Pool Villa</span>
+              <span class="pkg-feature">🛵 Scooter Tour</span>
+            </div>
+            <div class="pkg-footer">
+              <div class="pkg-price">
+                <div class="pkg-price-from">From</div>
+                <div class="pkg-price-amount">$2,199</div>
+                <div class="pkg-price-per">per person</div>
+              </div>
+              <a href="contact.html" class="btn btn-primary">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARISON TABLE -->
+  <section class="section-sm" style="background: var(--navy-mid); border-top: 1px solid var(--border);">
+    <div class="container">
+      <div class="section-header">
+        <p class="label">At a Glance</p>
+        <h2 class="display-sm">Package <em>Comparison</em></h2>
+      </div>
+      <div style="overflow-x:auto; border-radius:12px; border:1px solid rgba(255,255,255,.06);">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Package</th>
+              <th>Duration</th>
+              <th>From</th>
+              <th>Flights</th>
+              <th>All-Inclusive</th>
+              <th>Private Guide</th>
+              <th>Concierge</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Maldives Overwater Escape</td>
+              <td>8 Days</td>
+              <td style="color:var(--gold);">$2,499</td>
+              <td><span class="check">✓</span></td>
+              <td><span class="check">✓</span></td>
+              <td><span class="check">✓</span></td>
+              <td><span class="check">✓</span></td>
+            </tr>
+            <tr>
+              <td>Greek Island Odyssey</td>
+              <td>10 Days</td>
+              <td style="color:var(--gold);">$1,899</td>
+              <td><span class="check">✓</span></td>
+              <td><span class="cross">✗</span></td>
+              <td><span class="check">✓</span></td>
+              <td><span class="check">✓</span></td>
+            </tr>
+            <tr>
+              <td>Bali Wellness Retreat</td>
+              <td>8 Days</td>
+              <td style="color:var(--gold);">$1,299</td>
+              <td><span class="check">✓</span></td>
+              <td><span class="check">✓</span></td>
+              <td><span class="check">✓</span></td>
+              <td><span class="check">✓</span></td>
+            </tr>
+            <tr>
+              <td>Kenya Safari Supreme</td>
+              <td>12 Days</td>
+              <td style="color:var(--gold);">$3,999</td>
+              <td><span class="check">✓</span></td>
+              <td><span class="check">✓</span></td>
+              <td><span class="check">✓</span></td>
+              <td><span class="check">✓</span></td>
+            </tr>
+            <tr>
+              <td>Kyoto Cultural Immersion</td>
+              <td>9 Days</td>
+              <td style="color:var(--gold);">$1,999</td>
+              <td><span class="check">✓</span></td>
+              <td><span class="cross">✗</span></td>
+              <td><span class="check">✓</span></td>
+              <td><span class="check">✓</span></td>
+            </tr>
+            <tr>
+              <td>Amalfi Coast Romance</td>
+              <td>14 Days</td>
+              <td style="color:var(--gold);">$2,199</td>
+              <td><span class="cross">✗</span></td>
+              <td><span class="cross">✗</span></td>
+              <td><span class="check">✓</span></td>
+              <td><span class="check">✓</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-bg"></div>
+    <div class="container">
+      <div class="cta-content reveal">
+        <p class="label">Custom Itinerary</p>
+        <h2 class="display-md">Nothing Quite <em>Fits?</em></h2>
+        <p>We can build a completely bespoke package tailored entirely to your desires, budget, and travel style.</p>
+        <div class="cta-actions">
+          <a href="contact.html" class="btn btn-primary btn-lg">Design My Trip</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Package tab filter
+    const tabs = document.querySelectorAll('.pkg-tab');
+    const cards = document.querySelectorAll('#packages-grid .pkg-card');
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        const cat = tab.dataset.cat;
+
+        cards.forEach(card => {
+          const cats = card.dataset.cat || '';
+          if (cat === 'all' || cats.includes(cat)) {
+            card.style.display = '';
+            card.style.animation = 'fadeUp .4s ease forwards';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>

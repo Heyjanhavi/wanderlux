@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Wanderlux's handpicked destinations across the globe — from tropical paradises to ancient cultural wonders.">
+  <title>Destinations — Wanderlux</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈</text></svg>">
+</head>
+<body>
+
+  <div id="nav-placeholder"></div>
+
+  <!-- PAGE HERO -->
+  <section class="about-hero" style="--bg-url: url('https://images.unsplash.com/photo-1488085061387-422e29b40080?w=1600&q=80');">
+    <div class="page-hero-bg"></div>
+    <div class="container" style="position:relative; z-index:1;">
+      <p class="label" style="margin-bottom:1rem; opacity:0; animation: fadeUp 0.8s ease 0.3s forwards;">Explore the World</p>
+      <h1 class="display-lg" style="opacity:0; animation: fadeUp 0.8s ease 0.5s forwards;">
+        Our <em>Destinations</em>
+      </h1>
+      <p style="margin-top:1.25rem; color:rgba(255,255,255,0.65); max-width:500px; font-size:1.05rem; font-weight:300; opacity:0; animation: fadeUp 0.8s ease 0.7s forwards;">
+        85+ handpicked destinations across 6 continents — each one vetted by our team of travel experts.
+      </p>
+    </div>
+  </section>
+
+  <!-- DESTINATIONS -->
+  <section class="section">
+    <div class="container">
+      <!-- Filter Bar -->
+      <div class="filter-bar">
+        <span class="filter-label">Filter by:</span>
+        <button class="filter-btn active" data-filter="all">All Destinations</button>
+        <button class="filter-btn" data-filter="asia">Asia</button>
+        <button class="filter-btn" data-filter="europe">Europe</button>
+        <button class="filter-btn" data-filter="pacific">Pacific & Islands</button>
+        <button class="filter-btn" data-filter="americas">Americas</button>
+        <button class="filter-btn" data-filter="africa">Africa</button>
+      </div>
+
+      <!-- Grid -->
+      <div class="dest-page-grid">
+
+        <div class="dest-page-card reveal" data-region="pacific">
+          <div class="dest-page-img">
+            <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600&q=80" alt="Maldives">
+            <span class="dest-tag" style="position:absolute; top:1rem; left:1rem;">Featured</span>
+          </div>
+          <div class="dest-page-body">
+            <h3 class="dest-page-name">Maldives</h3>
+            <p class="dest-page-country">Indian Ocean · South Asia</p>
+            <p class="dest-page-desc">Crystal-clear lagoons, private overwater villas, and some of the world's finest marine ecosystems await in this paradise archipelago.</p>
+            <div class="dest-page-footer">
+              <div class="dest-price">from $2,499 <span>/ person</span></div>
+              <a href="packages.html" class="btn btn-ghost" style="padding:.55rem 1.25rem; font-size:.72rem;">View Packages</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="dest-page-card reveal reveal-delay-1" data-region="europe">
+          <div class="dest-page-img">
+            <img src="https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?w=600&q=80" alt="Santorini">
+          </div>
+          <div class="dest-page-body">
+            <h3 class="dest-page-name">Santorini</h3>
+            <p class="dest-page-country">Cyclades · Greece</p>
+            <p class="dest-page-desc">Whitewashed cliffside villages, iconic blue domes, volcanic beaches, and legendary sunsets over the Aegean Sea.</p>
+            <div class="dest-page-footer">
+              <div class="dest-price">from $1,899 <span>/ person</span></div>
+              <a href="packages.html" class="btn btn-ghost" style="padding:.55rem 1.25rem; font-size:.72rem;">View Packages</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="dest-page-card reveal reveal-delay-2" data-region="asia">
+          <div class="dest-page-img">
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80" alt="Bali">
+          </div>
+          <div class="dest-page-body">
+            <h3 class="dest-page-name">Bali</h3>
+            <p class="dest-page-country">Indonesia · Southeast Asia</p>
+            <p class="dest-page-desc">Ancient temples, lush terraced rice paddies, world-class wellness resorts, and a vibrant arts scene in the Island of the Gods.</p>
+            <div class="dest-page-footer">
+              <div class="dest-price">from $1,299 <span>/ person</span></div>
+              <a href="packages.html" class="btn btn-ghost" style="padding:.55rem 1.25rem; font-size:.72rem;">View Packages</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="dest-page-card reveal" data-region="europe">
+          <div class="dest-page-img">
+            <img src="https://images.unsplash.com/photo-1499678329028-101435549a4e?w=600&q=80" alt="Amalfi Coast">
+          </div>
+          <div class="dest-page-body">
+            <h3 class="dest-page-name">Amalfi Coast</h3>
+            <p class="dest-page-country">Campania · Italy</p>
+            <p class="dest-page-desc">Dramatic clifftop villages tumbling into the sea, the scent of lemon groves, and Italy's most exquisite coastal dining.</p>
+            <div class="dest-page-footer">
+              <div class="dest-price">from $2,199 <span>/ person</span></div>
+              <a href="packages.html" class="btn btn-ghost" style="padding:.55rem 1.25rem; font-size:.72rem;">View Packages</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="dest-page-card reveal reveal-delay-1" data-region="asia">
+          <div class="dest-page-img">
+            <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=600&q=80" alt="Kyoto">
+          </div>
+          <div class="dest-page-body">
+            <h3 class="dest-page-name">Kyoto</h3>
+            <p class="dest-page-country">Kansai · Japan</p>
+            <p class="dest-page-desc">Thousands of ancient shrines and temples, serene bamboo forests, geisha districts, and the breathtaking ephemeral beauty of cherry blossoms.</p>
+            <div class="dest-page-footer">
+              <div class="dest-price">from $1,999 <span>/ person</span></div>
+              <a href="packages.html" class="btn btn-ghost" style="padding:.55rem 1.25rem; font-size:.72rem;">View Packages</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="dest-page-card reveal reveal-delay-2" data-region="americas">
+          <div class="dest-page-img">
+            <img src="https://images.unsplash.com/photo-1531761535209-180857e963b9?w=600&q=80" alt="Patagonia">
+          </div>
+          <div class="dest-page-body">
+            <h3 class="dest-page-name">Patagonia</h3>
+            <p class="dest-page-country">Aysén · Chile</p>
+            <p class="dest-page-desc">The raw edge of the earth — colossal glaciers, pristine fjords, guanacos on golden plains, and towers of ancient granite piercing the sky.</p>
+            <div class="dest-page-footer">
+              <div class="dest-price">from $3,299 <span>/ person</span></div>
+              <a href="packages.html" class="btn btn-ghost" style="padding:.55rem 1.25rem; font-size:.72rem;">View Packages</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="dest-page-card reveal" data-region="africa">
+          <div class="dest-page-img">
+            <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=600&q=80" alt="Kenya Safari">
+          </div>
+          <div class="dest-page-body">
+            <h3 class="dest-page-name">Masai Mara</h3>
+            <p class="dest-page-country">Narok · Kenya</p>
+            <p class="dest-page-desc">Witness the greatest wildlife spectacle on Earth — the Great Migration — from a luxury tented camp in the heart of the Mara.</p>
+            <div class="dest-page-footer">
+              <div class="dest-price">from $3,999 <span>/ person</span></div>
+              <a href="packages.html" class="btn btn-ghost" style="padding:.55rem 1.25rem; font-size:.72rem;">View Packages</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="dest-page-card reveal reveal-delay-1" data-region="americas">
+          <div class="dest-page-img">
+            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=600&q=80" alt="Machu Picchu">
+          </div>
+          <div class="dest-page-body">
+            <h3 class="dest-page-name">Machu Picchu</h3>
+            <p class="dest-page-country">Cusco · Peru</p>
+            <p class="dest-page-desc">The lost city of the Incas, perched among cloud-wreathed Andean peaks. A journey that transcends mere tourism and becomes true pilgrimage.</p>
+            <div class="dest-page-footer">
+              <div class="dest-price">from $2,799 <span>/ person</span></div>
+              <a href="packages.html" class="btn btn-ghost" style="padding:.55rem 1.25rem; font-size:.72rem;">View Packages</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="dest-page-card reveal reveal-delay-2" data-region="europe">
+          <div class="dest-page-img">
+            <img src="https://images.unsplash.com/photo-1520986606214-8b456906c813?w=600&q=80" alt="Iceland">
+          </div>
+          <div class="dest-page-body">
+            <h3 class="dest-page-name">Iceland</h3>
+            <p class="dest-page-country">North Atlantic · Europe</p>
+            <p class="dest-page-desc">Dancing Northern Lights, volcanic hot springs, midnight sun, and dramatic landscapes of glaciers, geysers, and black sand beaches.</p>
+            <div class="dest-page-footer">
+              <div class="dest-price">from $2,499 <span>/ person</span></div>
+              <a href="packages.html" class="btn btn-ghost" style="padding:.55rem 1.25rem; font-size:.72rem;">View Packages</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PHOTO GALLERY -->
+  <section class="section" style="background:var(--navy-mid); border-top:1px solid var(--border);">
+    <div class="container">
+      <div class="section-header">
+        <p class="label">Visual Journey</p>
+        <h2 class="display-md">Gallery of <em>Wonders</em></h2>
+        <p>A glimpse into the extraordinary places that await you.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&q=75" alt="Mountains">
+          <div class="gallery-overlay"><svg fill="none" viewBox="0 0 24 24" stroke="white" stroke-width="1.5" width="32" height="32"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607zM10.5 7.5v6m3-3h-6"/></svg></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1578894381163-e72c17f2d45f?w=500&q=75" alt="Beach">
+          <div class="gallery-overlay"><svg fill="none" viewBox="0 0 24 24" stroke="white" stroke-width="1.5" width="32" height="32"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607zM10.5 7.5v6m3-3h-6"/></svg></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=500&q=75" alt="Landscape">
+          <div class="gallery-overlay"><svg fill="none" viewBox="0 0 24 24" stroke="white" stroke-width="1.5" width="32" height="32"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607zM10.5 7.5v6m3-3h-6"/></svg></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?w=500&q=75" alt="Venice">
+          <div class="gallery-overlay"><svg fill="none" viewBox="0 0 24 24" stroke="white" stroke-width="1.5" width="32" height="32"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607zM10.5 7.5v6m3-3h-6"/></svg></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=500&q=75" alt="Tropical">
+          <div class="gallery-overlay"><svg fill="none" viewBox="0 0 24 24" stroke="white" stroke-width="1.5" width="32" height="32"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607zM10.5 7.5v6m3-3h-6"/></svg></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=500&q=75" alt="India">
+          <div class="gallery-overlay"><svg fill="none" viewBox="0 0 24 24" stroke="white" stroke-width="1.5" width="32" height="32"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607zM10.5 7.5v6m3-3h-6"/></svg></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=500&q=75" alt="Nature">
+          <div class="gallery-overlay"><svg fill="none" viewBox="0 0 24 24" stroke="white" stroke-width="1.5" width="32" height="32"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607zM10.5 7.5v6m3-3h-6"/></svg></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1531761535209-180857e963b9?w=500&q=75" alt="Patagonia">
+          <div class="gallery-overlay"><svg fill="none" viewBox="0 0 24 24" stroke="white" stroke-width="1.5" width="32" height="32"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607zM10.5 7.5v6m3-3h-6"/></svg></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-bg"></div>
+    <div class="container">
+      <div class="cta-content reveal">
+        <p class="label">Your Turn</p>
+        <h2 class="display-md">Which Destination <em>Calls You?</em></h2>
+        <p>Our specialists will craft a personalised journey to anywhere your heart desires.</p>
+        <div class="cta-actions">
+          <a href="contact.html" class="btn btn-primary btn-lg">Start Planning</a>
+          <a href="packages.html" class="btn btn-outline btn-lg">See All Packages</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-placeholder"></div>
+
+  <div id="lightbox" class="lightbox">
+    <button class="lightbox-close" aria-label="Close">×</button>
+    <img id="lightbox-img" src="" alt="Gallery image">
+  </div>
+
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
